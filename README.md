@@ -79,7 +79,7 @@ I build modern web apps, and I test them too. By day I design and run functional
 
 ## ✦ Spin Me
 
-My name, in real 3D. GitHub draws the block below as a live model: **drag to turn it, scroll to zoom**. You'll find the letters H-A-S-S-A-A-N on a slab, Pixel (the round pet with ears) standing in front, and a few fireflies floating above.
+
 
 ```stl
 solid hassaan
@@ -8094,7 +8094,7 @@ endfacet
 endsolid hassaan
 ```
 
-<sub>If the model doesn't show (some apps and mobile views can't draw it), open this page on github.com in a browser.</sub>
+
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
